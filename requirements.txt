@@ -1,0 +1,6 @@
+django==4.2
+djangorestframework
+markdown
+django-filter
+django-jazzmin
+requests
